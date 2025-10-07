@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800px" height="600px" viewBox="0 0 800 600" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Resume Preview</title>
+    <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <rect fill="#FFFFFF" x="0" y="0" width="800" height="600"></rect>
+        <rect stroke="#E5E7EB" stroke-width="2" fill="#F9FAFB" x="100" y="50" width="600" height="500" rx="8"></rect>
+        
+        <!-- Header -->
+        <rect fill="#F3F4F6" x="150" y="80" width="500" height="60" rx="4"></rect>
+        <rect fill="#D1D5DB" x="300" y="95" width="200" height="30" rx="4"></rect>
+        
+        <!-- Summary -->
+        <rect fill="#F3F4F6" x="150" y="160" width="500" height="80" rx="4"></rect>
+        <rect fill="#D1D5DB" x="150" y="160" width="120" height="20" rx="4"></rect>
+        <rect fill="#E5E7EB" x="170" y="190" width="460" height="10" rx="2"></rect>
+        <rect fill="#E5E7EB" x="170" y="210" width="420" height="10" rx="2"></rect>
+        
+        <!-- Experience -->
+        <rect fill="#F3F4F6" x="150" y="260" width="500" height="120" rx="4"></rect>
+        <rect fill="#D1D5DB" x="150" y="260" width="120" height="20" rx="4"></rect>
+        <rect fill="#E5E7EB" x="170" y="290" width="200" height="15" rx="2"></rect>
+        <rect fill="#E5E7EB" x="170" y="315" width="460" height="10" rx="2"></rect>
+        <rect fill="#E5E7EB" x="170" y="335" width="420" height="10" rx="2"></rect>
+        <rect fill="#E5E7EB" x="170" y="355" width="440" height="10" rx="2"></rect>
+        
+        <!-- Education -->
+        <rect fill="#F3F4F6" x="150" y="400" width="500" height="70" rx="4"></rect>
+        <rect fill="#D1D5DB" x="150" y="400" width="120" height="20" rx="4"></rect>
+        <rect fill="#E5E7EB" x="170" y="430" width="200" height="15" rx="2"></rect>
+        <rect fill="#E5E7EB" x="170" y="455" width="300" height="10" rx="2"></rect>
+        
+        <!-- Skills -->
+        <rect fill="#F3F4F6" x="150" y="490" width="500" height="40" rx="4"></rect>
+        <rect fill="#D1D5DB" x="150" y="490" width="120" height="20" rx="4"></rect>
+        <rect fill="#E5E7EB" x="170" y="515" width="80" height="10" rx="10"></rect>
+        <rect fill="#E5E7EB" x="260" y="515" width="60" height="10" rx="10"></rect>
+        <rect fill="#E5E7EB" x="330" y="515" width="70" height="10" rx="10"></rect>
+        <rect fill="#E5E7EB" x="410" y="515" width="90" height="10" rx="10"></rect>
+        <rect fill="#E5E7EB" x="510" y="515" width="50" height="10" rx="10"></rect>
+    </g>
+</svg>
